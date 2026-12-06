@@ -3,8 +3,13 @@ require __DIR__ . '/../includes/bootstrap.php';
 $user = require_login();
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    [$ok, $message] = redeem_code($pdo, (int) $user['id'], post('code'),
-        $_SERVER['REMOTE_ADDR'], $env['CODE_SECRET']);
+    [$ok, $message] = redeem_code(
+        $pdo,
+        (int) $user['id'],
+        post('code'),
+        $_SERVER['REMOTE_ADDR'],
+        $env['CODE_SECRET']
+    );
     flash($message, $ok ? 'success' : 'danger');
     redirect('redeem.php');
 }
