@@ -9,8 +9,8 @@ Admin login, product add, batch generate aur CSV download, activate, reward add,
 ## Manual test (MySQL par aap bharein)
 | # | Test | Expected | Result |
 |---|---|---|---|
-| 1 | schema.sql import | 8 tables ban gaye | |
-| 2 | Admin login | Owner Dashboard khulta hai | |
+| 1 | schema.sql import | 8 tables ban gaye | pass|
+| 2 | Admin login | Owner Dashboard khulta hai |pass |
 | 3 | Customer register, mobile dobara | Error aata hai | |
 | 4 | Batch generate | CSV download, DB mein plain code nahi | |
 | 5 | Inactive batch ka code | Reject | |
