@@ -1,0 +1,4 @@
+</main>
+<script src="<?= $root ?>assets/js/app.js"></script>
+</body>
+</html>
